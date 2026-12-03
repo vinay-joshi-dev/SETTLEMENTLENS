@@ -13,6 +13,7 @@ const envSchema = z.object({
     .transform((v) => v === 'true'),
   JWT_SECRET: z.string().min(16).default('settlementlens-dev-secret-change-in-prod-32chars'),
   COOKIE_NAME: z.string().default('sl_token'),
+  COOKIE_SAME_SITE: z.enum(['lax', 'strict', 'none']).default('lax'),
   CLIENT_ORIGIN: z.string().default('http://localhost:3000'),
   MAX_UPLOAD_MB: z.coerce.number().positive().default(10),
 });

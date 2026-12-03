@@ -30,8 +30,8 @@ export function signAuthToken(userId: string): string {
 export function setAuthCookie(res: Response, token: string): void {
   res.cookie(env.COOKIE_NAME, token, {
     httpOnly: true,
-    sameSite: 'lax',
-    secure: env.NODE_ENV === 'production',
+    sameSite: env.COOKIE_SAME_SITE,
+    secure: env.NODE_ENV === 'production' || env.COOKIE_SAME_SITE === 'none',
     maxAge: 7 * 24 * 60 * 60 * 1000,
     path: '/',
   });
@@ -40,8 +40,8 @@ export function setAuthCookie(res: Response, token: string): void {
 export function clearAuthCookie(res: Response): void {
   res.clearCookie(env.COOKIE_NAME, {
     httpOnly: true,
-    sameSite: 'lax',
-    secure: env.NODE_ENV === 'production',
+    sameSite: env.COOKIE_SAME_SITE,
+    secure: env.NODE_ENV === 'production' || env.COOKIE_SAME_SITE === 'none',
     path: '/',
   });
 }
