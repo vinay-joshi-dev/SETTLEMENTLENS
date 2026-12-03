@@ -1,0 +1,13 @@
+order_id,order_date,customer_name,customer_email,gross_amount,discount,tax,net_amount,payment_method,status
+KHG-2026-1001,2026-11-10,Aarav Sharma,aarav.sharma@example.in,2499.00,0.00,381.20,2499.00,UPI,paid
+KHG-2026-1002,2026-11-10,Priya Nair,priya.nair@example.in,4999.00,500.00,686.29,4499.00,Credit Card,paid
+KHG-2026-1003,2026-11-11,Rohan Kulkarni,rohan.k@example.in,1850.00,0.00,282.20,1850.00,UPI,paid
+KHG-2026-1004,2026-11-11,Meera Iyer,meera.iyer@example.in,3200.00,200.00,457.63,3000.00,NetBanking,paid
+KHG-2026-1005,2026-11-12,Vikram Patel,vikram.p@example.in,6500.00,0.00,991.53,6500.00,Credit Card,paid
+KHG-2026-1006,2026-11-12,Ananya Gupta,ananya.g@example.in,1299.00,0.00,198.15,1299.00,UPI,paid
+KHG-2026-1017,2026-11-13,Siddharth Rao,sid.rao@example.in,8400.00,400.00,1220.34,8000.00,Credit Card,paid
+KHG-2026-1008,2026-11-13,Neha Verma,neha.v@example.in,2750.00,0.00,419.49,2750.00,Debit Card,paid
+KHG-2026-1009,2026-11-14,Kabir Malhotra,kabir.m@example.in,5400.00,0.00,823.73,5400.00,UPI,paid
+KHG-2026-1010,2026-11-15,Divya Krishnan,divya.k@example.in,3600.00,0.00,549.15,3600.00,UPI,paid
+KHG-2026-1011,2026-11-16,Arjun Mehta,arjun.m@example.in,4200.00,0.00,640.68,4200.00,Credit Card,paid
+KHG-2026-1012,2026-11-17,Sneha Joshi,sneha.j@example.in,1950.00,0.00,297.46,1950.00,UPI,paid
